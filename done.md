@@ -8,7 +8,7 @@ void done ( void )
 Calling this function will initiate the following
 
 1. Existing PHP headers will be imported into SecureHeaders' internal list, parsed, and then removed from PHPs list
-2. [Automatic header functions](automatic-header-functions) will be applied
+2. [Automatic header functions](auto) will be applied
 3. [CSP](csp), [HSTS](hsts), and [HPKP](hpkp) policies will be compiled and added to SecureHeaders' internal header list 
 4. Headers queued for [removal](remove_header) will be deleted from SecureHeaders' internal header list
 5. [Safe Mode](safe_mode) will examine the list of headers, and make any required changes according to its settings
