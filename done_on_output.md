@@ -9,6 +9,6 @@ If unconfigured, the default setting for `->done_on_output` is off.
 
 ## Parameters
 ### mode
-[mode](#mode) is the on/off setting. Any value of type that is loosely castable to a boolean is valid. Passing a boolean of value `true` will turn output buffering on, passing a boolean of value `false` will turn it off. The integers `1` and `0` will do the same respectively.
+`mode` is the on/off setting. Any value of type that is loosely castable to a boolean is valid. Passing a boolean of value `true` will turn output buffering on, passing a boolean of value `false` will turn it off. The integers `1` and `0` will do the same respectively.
 
 
