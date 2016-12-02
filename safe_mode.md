@@ -30,6 +30,8 @@ $headers->safe_mode();
 
 The same above notice will be generated, max-age will be modified to 1 day, and the preload and includesubdomains flags will be removed. 
 
+Note that exceptions can be made to safe-mode on a header by header basis with [`->safe_mode_exception`](safe_mode_exception)
+
 ## Parameters
 ### mode
 Loosely casted to a boolean, `true` turns safe mode on, `false` turns it off. The exception being the string 'off' case-insensitively, which will operate as if it was casted to `false` (this makes the behaviour more similar to the way some values are set in PHP ini files).
