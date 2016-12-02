@@ -6,4 +6,4 @@
 * [hpkp](hpkp)
 * [hsts](hsts)
 * [remove_header](remove_header)
-* [safe_mode][safe_mode]
+* [safe_mode](safe_mode)
