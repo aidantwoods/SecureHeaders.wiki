@@ -1,6 +1,11 @@
 ## Description
 ```php
-void hpkp ( string | array $pins, int | string $max_age [, $subdomains = null [, string $report_uri = null ] ] )
+void hpkp ( 
+    string | array $pins,
+    int | string $max_age 
+    [, $subdomains = null 
+    [, string $report_uri = null ] ] 
+)
 ```
 
 `->hpkp()` is used to add and configure the HTTP Public Key Pins header.
