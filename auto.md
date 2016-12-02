@@ -9,7 +9,7 @@ If unconfigured, the default setting for `->auto` is `SecureHeaders::AUTO_ALL`.
 
 ## Parameters
 ### mode
-[mode](#mode) Accepts one or more of the following constants. Multiple constants may be specified by combination using [bitwise operators](https://secure.php.net/manual/language.operators.bitwise.php)
+`mode` Accepts one or more of the following constants. Multiple constants may be specified by combination using [bitwise operators](https://secure.php.net/manual/language.operators.bitwise.php)
 
 ## Valid Constants
 ### AUTO_ALL
