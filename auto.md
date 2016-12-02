@@ -14,7 +14,10 @@ If unconfigured, the default setting for `->auto` is `SecureHeaders::AUTO_ALL`.
 ## Valid Constants
 ### AUTO_ALL
 ```php
-SecureHeaders::AUTO_ALL = SecureHeaders::AUTO_ADD | SecureHeaders::AUTO_REMOVE | SecureHeaders::AUTO_COOKIE_SECURE | SecureHeaders::AUTO_COOKIE_HTTPONLY
+SecureHeaders::AUTO_ALL = SecureHeaders::AUTO_ADD
+                        | SecureHeaders::AUTO_REMOVE
+                        | SecureHeaders::AUTO_COOKIE_SECURE
+                        | SecureHeaders::AUTO_COOKIE_HTTPONLY
 ```
 `AUTO_ALL` will enable everything listed below.
 
