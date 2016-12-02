@@ -3,7 +3,7 @@
 void hpkp ( 
     string | array $pins,
     int | string $max_age 
-    [, $subdomains = null 
+    [, mixed $subdomains = null 
     [, string $report_uri = null ] ] 
 )
 ```
@@ -30,7 +30,7 @@ The above will add `pin1`, `pin2`, and `pin3` with the associated hash label `sh
 The length, in seconds that a browser should enforce the policy after last receiving it.
 
 ### subdomains
-Whether to include the `includeSubDomains` flag to deploy the policy across the entire domain.
+Loosely casted to a boolean, whether to include the `includeSubDomains` flag to deploy the policy across the entire domain. `true` enables this flag.
 
 ### report_uri
 A reporting address to send violation reports to.
