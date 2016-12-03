@@ -3,6 +3,7 @@
 * [csp](csp)
 * [done](done)
 * [done_on_output](done_on_output)
+* [error_reporting](error_reporting)
 * [hpkp](hpkp)
 * [hsts](hsts)
 * [remove_header](remove_header)
