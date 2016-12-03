@@ -29,6 +29,8 @@ The above will add `pin1`, `pin2`, and `pin3` with the associated hash label `sh
 ### max_age
 The length, in seconds that a browser should enforce the policy after last receiving it.
 
+If this is left unset across all calls to  `->hpkp`, the value will default to 10 seconds (which isn't much use – so it is best to set the value).
+
 ### subdomains
 Loosely casted to a boolean, whether to include the `includeSubDomains` flag to deploy the policy across the entire domain. `true` enables this flag.
 
