@@ -12,5 +12,6 @@
 
 ### Policies
 * [csp](csp)
+* [cspro](cspro)
 * [hpkp](hpkp)
 * [hsts](hsts)
