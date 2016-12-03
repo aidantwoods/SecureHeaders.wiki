@@ -1,10 +1,16 @@
 # Functions
-* [auto](auto)
-* [csp](csp)
+## General
 * [done](done)
 * [done_on_output](done_on_output)
+* [header](header)
+* [remove_header](remove_header)
+
+## Settings
+* [auto](auto)
 * [error_reporting](error_reporting)
+* [safe_mode](safe_mode)
+
+## Policies
+* [csp](csp)
 * [hpkp](hpkp)
 * [hsts](hsts)
-* [remove_header](remove_header)
-* [safe_mode](safe_mode)
