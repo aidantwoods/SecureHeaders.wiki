@@ -8,6 +8,7 @@
 ### Settings
 * [auto](auto)
 * [error_reporting](error_reporting)
+* [protected_cookie](protected_cookie)
 * [safe_mode](safe_mode)
 
 ### Policies
