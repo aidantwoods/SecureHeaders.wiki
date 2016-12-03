@@ -7,7 +7,7 @@ void add_header (
 )
 ```
 
-Add a header to SecureHeaders' internal header list.
+`->add_header()` is used to add a header to SecureHeaders' internal header list.
 
 ## Parameters
 ### name
