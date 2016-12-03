@@ -1,10 +1,10 @@
 ## Description
 ```php
 void hpkp ( 
-    string | array $pins,
-    int | string $max_age 
+    string | array $pins
+    [, int | string $max_age = null
     [, mixed $subdomains = null 
-    [, string $report_uri = null ] ] 
+    [, string $report_uri = null ] ] ] 
 )
 ```
 
