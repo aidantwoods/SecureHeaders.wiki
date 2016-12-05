@@ -9,7 +9,7 @@ string csp_hash(
 )
 ```
 
-`->csp_hash()` is used to generate a hash of the provided [`$string`](string) value, and have it added to the [`$friendly_directive`](friendly_directive) directive in CSP.
+`->csp_hash()` is used to generate a hash of the provided [`$string`](string) value, and have it added to the [`$friendly_directive`](#friendly_directive) directive in CSP.
 
 ## Parameters
 ### friendly_directive
