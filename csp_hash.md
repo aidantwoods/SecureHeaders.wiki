@@ -3,8 +3,8 @@
 string csp_hash(
     string $friendly_directive,
     string $string
-    [, string $algo = null
-    [, mixed $is_file = 'sha256'
+    [, string $algo = 'sha256'
+    [, mixed $is_file = null
     [, mixed $report_only = null ] ] ]
 )
 ```
