@@ -26,3 +26,5 @@ $headers->remove_cookie('cookie3');
 ```
 
 The cookie with the name `cookie2` will be sent, the others will be removed.
+
+(Note there is no need to call [`->done()`](done) after any of this because [`->done_on_output()`](done_on_output) was configured to send the headers on the first byte of output).
