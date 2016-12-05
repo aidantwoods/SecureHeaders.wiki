@@ -11,6 +11,7 @@
 * [protected_cookie](protected_cookie)
 * [safe_mode](safe_mode)
 * [safe_mode_exception](safe_mode_exception)
+* [strict_mode](strict_mode)
 
 ### Policies
 * [csp](csp)
