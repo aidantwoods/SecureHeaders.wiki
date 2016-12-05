@@ -1,9 +1,4 @@
 # Functions
-### General
-* [done](done)
-* [done_on_output](done_on_output)
-* [header](header)
-* [remove_header](remove_header)
 
 ### Settings
 * [auto](auto)
@@ -18,3 +13,9 @@
 * [cspro](cspro)
 * [hpkp](hpkp)
 * [hsts](hsts)
+
+### General
+* [done](done)
+* [done_on_output](done_on_output)
+* [header](header)
+* [remove_header](remove_header)
