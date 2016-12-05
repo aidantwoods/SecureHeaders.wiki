@@ -1,8 +1,8 @@
 ## Description
 ```php
 string csp_nonce(
-    $friendly_directive
-    [, $report_only = null ]
+    string $friendly_directive
+    [, mixed $report_only = null ]
 )
 ```
 
