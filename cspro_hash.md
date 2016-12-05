@@ -3,7 +3,7 @@
 string cspro_hash(
     string $friendly_directive,
     string $string
-    [, string $algo = null
+    [, string $algo = 'sha256'
     [, mixed $is_file = null ] ]
 )
 ```
