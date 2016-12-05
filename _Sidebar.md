@@ -20,4 +20,5 @@
 
 ### Headers and Cookies
 * [header](header)
+* [remove_cookie](remove_cookie)
 * [remove_header](remove_header)
