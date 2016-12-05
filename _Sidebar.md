@@ -19,6 +19,10 @@
 * [hpkp](hpkp)
 * [hsts](hsts)
 
+### Policy Amending
+* [remove_csp_directive](remove_csp_directive)
+* [remove_csp_source](remove_csp_source)
+
 ### Headers and Cookies
 * [header](header)
 * [remove_cookie](remove_cookie)
