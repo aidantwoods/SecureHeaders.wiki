@@ -21,8 +21,8 @@
 
 ### CSP Hashes and Nonces
 * [csp_hash](csp_hash)
-* [cspro_hash](cspro_hash)
 * [csp_hash_file](csp_hash_file)
+* [cspro_hash](cspro_hash)
 * [cspro_hash_file](cspro_hash_file)
 * [csp_nonce](csp_nonce)
 * [cspro_nonce](cspro_nonce)
