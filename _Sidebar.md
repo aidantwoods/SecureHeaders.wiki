@@ -22,6 +22,7 @@
 ### Policy Amending
 * [remove_csp_directive](remove_csp_directive)
 * [remove_csp_source](remove_csp_source)
+* [reset_csp](reset_csp)
 
 ### Headers and Cookies
 * [header](header)
