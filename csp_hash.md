@@ -22,7 +22,7 @@ The string that should be hashed and added to the [`$friendly_directive`](friend
 The hashing algorithm to use. CSP currently supports `sha256`, `sha384`, `sha512`.
 
 ### is_file
-Loosely casted as a boolean. Indicates that [`string`](string) instead specifies a file path.
+Loosely casted as a boolean. Indicates that [`$string`](string) instead specifies a file path.
 
 ### report_only
 Loosely casted as a boolean. Indicates that the hash should be added to the report only policy `true`, or the enforced policy `false`.
