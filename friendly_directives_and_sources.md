@@ -4,7 +4,7 @@ Friendly directives and sources are included as shorthands for some of the CSP d
 The full array translation is below:
 
 
-### Friendly directive translations
+### Directives
 ```php
 array(
     'default'   =>  'default-src',
@@ -22,7 +22,7 @@ array(
     'reporting' =>  'report-uri'
 );
 ```
-### Friendly source translations
+### Sources
 ```php
 array(
     'self'              => "'self'",
