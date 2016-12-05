@@ -6,7 +6,7 @@ string csp_nonce(
 )
 ```
 
-`->csp_nonce()` can be used to securely generate a nonce value, and have it be added to the [`$friendly_directive`](friendly_directive) in CSP.
+`->csp_nonce()` can be used to securely generate a nonce value, and have it be added to the [`$friendly_directive`](#friendly_directive) in CSP.
 
 ## Parameters
 ### friendly_directive
