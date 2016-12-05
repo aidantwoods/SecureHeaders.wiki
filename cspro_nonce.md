@@ -5,4 +5,4 @@ string cspro_nonce(
 )
 ```
 
-`->cspro_nonce()` is an alias for [`->csp_nonce()`](csp_nonce) with [report_only](report_only) set to true.
+`->cspro_nonce()` is an alias for [`->csp_nonce()`](csp_nonce) with [report_only](csp_nonce#report_only) set to true.
