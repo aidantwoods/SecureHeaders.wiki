@@ -1,0 +1,28 @@
+## Description
+```php
+string csp_hash(
+    string $friendly_directive,
+    string $string
+    [, string $algo = null
+    [, mixed $is_file = null
+    [, mixed $report_only = null ] ] ]
+)
+```
+
+`->csp_hash()` is used to add and combine various CSP directives, sources, flags, and modes.
+
+## Parameters
+### friendly_directive
+The (case insensitive) [friendly name](friendly_directives_and_sources#directives) that the hash should be to be added to.
+
+### string
+The string that should be hashed and added to the [`$friendly_directive`](friendly_directive) directive.
+
+### algo
+The hashing algorithm to use. CSP currently supports `sha256`, `sha384`, `sha512`.
+
+### is_file
+Loosely casted as a boolean. Indicates that [`string`](string) instead specifies a file path.
+
+### report_only
+Loosely casted as a boolean. Indicates that the hash should be added to the report only policy `true`, or the enforced policy `false`.
