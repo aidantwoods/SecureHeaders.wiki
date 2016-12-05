@@ -21,9 +21,9 @@
 
 ### CSP Settings and Extensions
 * [csp_hash](csp_hash)
-* [csp_hash](cspro_hash)
-* [csp_hash](csp_hash_file)
-* [csp_hash](cspro_hash_file)
+* [cspro_hash](cspro_hash)
+* [csp_hash_file](csp_hash_file)
+* [cspro_hash_file](cspro_hash_file)
 * [remove_csp_directive](remove_csp_directive)
 * [remove_csp_source](remove_csp_source)
 * [reset_csp](reset_csp)
