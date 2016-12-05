@@ -1,5 +1,9 @@
 # Functions
 
+### General
+* [done](done)
+* [done_on_output](done_on_output)
+
 ### Settings
 * [auto](auto)
 * [error_reporting](error_reporting)
@@ -14,8 +18,6 @@
 * [hpkp](hpkp)
 * [hsts](hsts)
 
-### General
-* [done](done)
-* [done_on_output](done_on_output)
+### Headers and Cookies
 * [header](header)
 * [remove_header](remove_header)
