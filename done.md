@@ -17,4 +17,4 @@ Calling this function will initiate the following
    * Missing security headers will be reported as `E_USER_WARNING`
    * Misconfigured headers will be reported as `E_USER_WARNING` or `E_USER_NOTICE` depending on severity, the former being most severe an issue.
 
-
+**Note:** Calling this function is **required** before the first byte of output in order for SecureHeaders to (be able to) do anything. If you're not sure when the first byte of output might occur, or simply don't want to have to call this every time – take a look at [`->done_on_output`](done_on_output) to have SecureHeaders take care of this for you.
