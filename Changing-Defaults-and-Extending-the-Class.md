@@ -1,0 +1,70 @@
+SecureHeaders deliberately doesn't have its own `__construct` function that needs implementing, so that extending can be as easy as possible. Simply fill your own `__construct` function with as many defaults as you'd like to apply, and create an instance of your extension instead!
+
+Here are some examples of what you might want to include:
+
+### Baseline CSP
+Need a base CSP on every page, this one automatically adds Google's font CDN, the current origin, and font awesome from Cloudflare's CDN as a base CSP.
+```php
+class CustomSecureHeaders extends SecureHeaders{
+    public function __construct()
+    {
+        $this->csp($this->base);
+    }
+    private $base = array(
+        'default' => 'self',
+        'style' => [
+            'self',
+            'https://fonts.googleapis.com/',
+            'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/'
+        ]
+    );
+}
+```
+A page that wants to use this, now only need the following:
+```php
+$headers = new CustomSecureHeaders;
+```
+
+Of course, if you want to add additional CSP sources on the fly per page, simply call [`->csp`](csp) at some point before [`->done`](done).
+
+
+### Auto send headers
+Don't want to have to call [`->done`](done), write an extension that enables [`->done_on_output`](done_on_output) on instance construction.
+```php
+
+class CustomSecureHeaders extends SecureHeaders{
+    public function __construct()
+    {
+        $this->done_on_output();
+    }
+}
+```
+Similar to above, you now only need to create an instance of your extension to apply that default.
+```php
+$headers = new CustomSecureHeaders;
+```
+
+### Whatever suits you
+This one will enable [`->done_on_output`](done_on_output), generate some nonces to use for `style-src` and `script-src`, and enable [`->strict_mode`](strict_mode)
+
+```php
+class CustomSecureHeaders extends SecureHeaders{
+    public $style_nonce;
+    public $script_nonce;
+    
+    public function __construct()
+    {
+        $this->done_on_output();
+
+        $this->strict_mode();
+
+        $this->style_nonce = $this->csp_nonce('style');
+        $this->script_nonce = $this->csp_nonce('script');
+    }
+}
+```
+
+Again, this can all be applied by creating an instance of the extension
+```php
+$headers = new CustomSecureHeaders;
+```
