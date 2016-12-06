@@ -8,6 +8,8 @@ string csp_nonce(
 
 `->csp_nonce()` can be used to securely generate a nonce value, and have it be added to the [`$friendly_directive`](#friendly_directive) in CSP.
 
+**Make sure not to use nonces where the content given the nonce is partially of user origin! This would allow an attacker to bypass the protections of CSP!**
+
 ## Parameters
 ### friendly_directive
 The (case insensitive) [friendly name](friendly_directives_and_sources#directives) that the nonce should be to be added to.
