@@ -1,5 +1,7 @@
 SecureHeaders deliberately doesn't have its own `__construct` function that needs implementing, so that extending can be as easy as possible. Simply fill your own `__construct` function with as many defaults as you'd like to apply, and create an instance of your extension instead!
 
+Take a browse through the functions on the right to see what kind of functionality is available to you. Of course, any defaults you don't change will be carried through to the extension – so you can still benefit from [`->auto`](auto) and all its contained functions.
+
 Here are some examples of what you might want to include:
 
 ### Baseline CSP
