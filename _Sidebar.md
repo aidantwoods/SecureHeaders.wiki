@@ -1,3 +1,6 @@
+# Information
+* [Changing Defaults and Extending the Class](Changing-Defaults-and-Extending-the-Class)
+
 # Functions
 
 ### General
