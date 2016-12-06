@@ -72,5 +72,6 @@ Again, this can all be applied by creating an instance of the extension
 $headers = new CustomSecureHeaders;
 ```
 
-Note that because [`csp_nonce`](csp_nonce) returns the nonce value, the nonce for `script-src` can now be accessed globally via `$headers->script_nonce`, and similarly for the style nonce. This should make embedding the nonce value in any scripts or style attributes relatively easy. 
-**Make sure not to use nonces where the content is partially of user origin! This would allow an attacker to bypass the protections of CSP!**
+Note that because [`csp_nonce`](csp_nonce) returns the nonce value, the nonce for `script-src` can now be accessed globally via `$headers->script_nonce`, and similarly for the style nonce. This should make embedding the nonce value in any scripts or style attributes relatively easy.
+
+**Make sure not to use nonces where the content given the nonce is partially of user origin! This would allow an attacker to bypass the protections of CSP!**
