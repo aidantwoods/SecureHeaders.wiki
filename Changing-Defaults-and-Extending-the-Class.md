@@ -12,6 +12,7 @@ class CustomSecureHeaders extends SecureHeaders{
     {
         $this->csp($this->base);
     }
+
     private $base = array(
         'default' => 'self',
         'style' => [
@@ -47,7 +48,7 @@ $headers = new CustomSecureHeaders;
 ```
 
 ### Whatever suits you
-This one will enable [`->done_on_output`](done_on_output), generate some nonces to use for `style-src` and `script-src`, and enable [`->strict_mode`](strict_mode)
+This one will enable [`->done_on_output`](done_on_output), generate some nonces to use for `style-src` and `script-src`, and enable [`->strict_mode`](strict_mode).
 
 ```php
 class CustomSecureHeaders extends SecureHeaders{
@@ -70,3 +71,6 @@ Again, this can all be applied by creating an instance of the extension
 ```php
 $headers = new CustomSecureHeaders;
 ```
+
+Note that because [`csp_nonce`](csp_nonce) returns the nonce value, the nonce for `script-src` can now be accessed globally via `$headers->script_nonce`, and similarly for the style nonce. This should make embedding the nonce value in any scripts or style attributes relatively easy. 
+**Make sure not to use nonces where the content is partially of user origin! This would allow an attacker to bypass the protections of CSP!**
