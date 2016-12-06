@@ -28,6 +28,9 @@
 * [cspro_nonce](cspro_nonce)
 
 ### Policy Adjustments
+* [hpkp_subdomains](hpkp_subdomains)
+* [hsts_preload](hsts_preload)
+* [hsts_subdomains](hsts_subdomains)
 * [remove_csp_directive](remove_csp_directive)
 * [remove_csp_source](remove_csp_source)
 * [reset_csp](reset_csp)
