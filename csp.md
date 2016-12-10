@@ -5,6 +5,8 @@ void csp ( mixed $csp1 [, mixed $... ] )
 
 `->csp()` is used to add and combine various CSP directives, sources, flags, and modes.
 
+The `->csp()` function supports [friendly names](friendly_directives_and_sources)!
+
 ## Parameters
 ### csp
 The exact interpretation of `csp` is type dependent.
