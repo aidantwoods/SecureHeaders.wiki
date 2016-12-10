@@ -25,10 +25,11 @@
 ### CSP Hashes and Nonces
 * [csp_hash](csp_hash)
 * [csp_hash_file](csp_hash_file)
+* [csp_nonce](csp_nonce)
 * [cspro_hash](cspro_hash)
 * [cspro_hash_file](cspro_hash_file)
-* [csp_nonce](csp_nonce)
 * [cspro_nonce](cspro_nonce)
+* [return_existing_nonce](return_existing_nonce)
 
 ### Policy Adjustments
 * [hpkp_subdomains](hpkp_subdomains)
