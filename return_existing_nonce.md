@@ -7,7 +7,7 @@ void return_existing_nonce ( [ mixed $mode = true ] )
 
 When enabled, the existing nonce will be returned. When disabled, a new nonce will be generated for the directive, added alongside the existing one, and the new nonce will be returned.
 
-If unset, the default mode for this setting is enabled.
+If not explicitly set, the default mode for this setting is enabled.
 
 ## Parameters
 ### mode
