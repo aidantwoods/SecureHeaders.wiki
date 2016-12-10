@@ -16,7 +16,7 @@ string csp_hash(
 The (case insensitive) [friendly name](friendly_directives_and_sources#directives) that the hash should be to be added to.
 
 ### string
-The string that should be hashed and added to the [`$friendly_directive`](friendly_directive) directive.
+The string that should be hashed and added to the [`$friendly_directive`](friendly_directives_and_sources#directives) directive.
 
 ### algo
 The hashing algorithm to use. CSP currently supports `sha256`, `sha384`, `sha512`.
