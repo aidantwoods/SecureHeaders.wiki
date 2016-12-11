@@ -1,13 +1,13 @@
 # Information
 * [Getting Started](Getting Started)
 * [Changing Defaults and Extending the Class](Changing-Defaults-and-Extending-the-Class)
+* [Friendly Names](friendly_directives_and_sources)
 
 # Functions
 
 ### General
 * [done](done)
 * [done_on_output](done_on_output)
-* [Friendly Names](friendly_directives_and_sources)
 
 ### Settings
 * [auto](auto)
