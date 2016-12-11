@@ -51,10 +51,7 @@ $headers = new CustomSecureHeaders;
 This one will enable [`->done_on_output`](done_on_output), generate some nonces to use for `style-src` and `script-src`, and enable [`->strict_mode`](strict_mode).
 
 ```php
-class CustomSecureHeaders extends SecureHeaders{
-    public $style_nonce;
-    public $script_nonce;
-    
+class CustomSecureHeaders extends SecureHeaders{    
     public function __construct()
     {
         $this->done_on_output();
