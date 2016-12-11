@@ -116,6 +116,6 @@ $headers->done();
 ```
 Here, [`->strict_mode`](strict_mode) is used. Strict mode will deploy Strict-Transport-Security with a one year duration, and `includeSubDomains` and `preload` flags. (You'll still have to [manually submit](https://hstspreload.appspot.com/) your domain to become preloaded though).
 
-Strict mode will also opportunistically enabled `'strict-dynamic'` in CSP – which disables the whitelist in CSP3 compliant browsers for the `script-src` directive in favour of hashes and nonces.
+Strict mode will also opportunistically enable `'strict-dynamic'` in CSP – which disables the whitelist in CSP3 compliant browsers for the `script-src` directive in favour of hashes and nonces.
 
 The line calling [`->csp_nonce`](csp_nonce) simply generates a nonce for the `script-src` directive. Note that this nonce can be retrieved at any time by calling the same function with `script-src`, or one of its friendly names (as above). By default `->csp_nonce` will only generate a new nonce for the directive if one does not already exist, and will always return a nonce for the directive specified (whether it be newly generated, or an already existing nonce).
