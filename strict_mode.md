@@ -11,6 +11,8 @@ This will disable the source whitelist in `script-src` in CSP3 compliant browser
 
 [1]: https://research.google.com/pubs/pub45542.html "The Insecurity of Whitelists and the Future of Content Security Policy"
 
+Don't forget to [manually submit](https://hstspreload.appspot.com/) your domain to the HSTS preload list if you are using this option.
+
 
 ## Parameters
 ### mode
