@@ -7,6 +7,7 @@
 ### General
 * [done](done)
 * [done_on_output](done_on_output)
+* [friendly_directives_and_sources](Friendly Names)
 
 ### Settings
 * [auto](auto)
