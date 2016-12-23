@@ -2,8 +2,7 @@
 ```php
 void header (
     string $name
-    [, string $value = null
-    [, boolean $attempt_name_correction = true ] ]
+    [, string $value = null ]
 )
 ```
 
