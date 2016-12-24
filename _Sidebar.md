@@ -11,6 +11,7 @@
 
 ### Settings
 * [auto](auto)
+* [correct_header_name](correct_header_name)
 * [csp_legacy](csp_legacy)
 * [error_reporting](error_reporting)
 * [protected_cookie](protected_cookie)
