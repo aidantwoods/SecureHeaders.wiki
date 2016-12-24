@@ -38,7 +38,7 @@ The following details behaviour that is automatically applied to every instance 
 ### Added Headers
 When `->done` was called, SecureHeaders analysed all the headers already loaded in PHPs internal list. 
 
-As part of this process, the following headers will be sent. This provided they don't already have values (and are not explicitly removed using [`->remove_header`](remove_header).
+As part of this process, the following headers will be sent. This provided they don't already have values (and are not explicitly removed using [`->remove_header`](remove_header)).
 
 ```
 X-Content-Type-Options:nosniff
