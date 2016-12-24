@@ -21,7 +21,7 @@ As an aside to that warning, do take a look at [`->safe_mode`](safe_mode) if you
 
 # Getting Started
 
-To get started with SecureHeaders, you need only include the class and call [`->done`](done) before your first byte of output. If you're not sure where, or what that is then you can tell SecureHeaders to set all the headers for you when output is generated, using [`->done_on_output`](done_on_output).
+To get started with SecureHeaders, you need only create an instance of the class and call [`->done`](done) before your first byte of output. If you're not sure where, or what that is then you can tell SecureHeaders to set all the headers for you when output is generated, using [`->done_on_output`](done_on_output).
 
 The former option is simply the following two lines of code:
 ```php
