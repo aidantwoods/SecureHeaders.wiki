@@ -55,7 +55,7 @@ SecureHeaders will also note that neither a Content-Security-Policy has been def
 
 ### Removed Headers
 
-Additionally, some headers will be removed. In particular the header `X-Powered-By` (often sent by default) will be removed by SecureHeaders. This header is removed because it often leaks quite detailed version information about the current PHP installation. While certainly not a vulnerability itself, this header can aid an attacker in profiling the system – lets not give them any free information.
+Additionally, some headers will be removed. In particular the header `X-Powered-By` (often sent by default) will be removed by SecureHeaders. This header is removed because it often leaks quite detailed version information about the current PHP installation. While certainly not a vulnerability itself, this header can aid an attacker in profiling the system (let's not give out this information for free).
 
 It is also advisable that the `Server` header is removed, because it leaks much of the same information. SecureHeaders will attempt to remove it. However, it is unlikely PHP will be able to affect this header if the underlying web server is sending it. So this header should be configured manually in the web server.
 
