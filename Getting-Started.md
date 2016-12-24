@@ -1,6 +1,6 @@
 Before the real introduction, the following should be taken as a good implementation examples (SecureHeaders will tell you if you're missing policies, or if they look questionable).
 
-These aren't good because they're short, rather they make use of some key browser security features (namely HSTS and CSP)
+These aren't good because they're short, rather they make use of some key browser security features (namely [HSTS](hsts) and [CSP](csp))
 
 ```php
 $headers = new SecureHeaders();
