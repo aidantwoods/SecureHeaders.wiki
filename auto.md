@@ -25,7 +25,7 @@ SecureHeaders::AUTO_ALL = SecureHeaders::AUTO_ADD
 ```php
 SecureHeaders::AUTO_ADD
 ```
-`AUTO_ADD` will cause headers that are not [staged for removal](remove_header) nor already set, to be automatically added without need to specify them. The headers that will be automatically applied are as follows:
+`AUTO_ADD` will make the following [header proposals](header-proposals):
 ```
 X-Content-Type-Options:nosniff
 X-Frame-Options:Deny
