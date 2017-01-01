@@ -5,7 +5,7 @@ void strict_mode ( [ mixed $mode = true ] )
 
 `->strict_mode()` will turn strict mode on or off.
 
-When enabled, strict mode will auto-enable HSTS with a 1 year duration, and the `includeSubDomains` and `preload` flags set. Note that this HSTS is made as a [header proposal](header-proposals), and can thus be removed or modified.
+When enabled, strict mode will auto-enable HSTS with a 1 year duration, and the `includeSubDomains` and `preload` flags set. Note that this HSTS policy is made as a [header proposal](header-proposals), and can thus be removed or modified.
 
 The source keyword `'strict-dynamic'` will also be added to the first of the following directives that exist: `script-src`, `default-src`; if that directive also contains a nonce or hash source value, and not otherwise.
 
