@@ -2,6 +2,7 @@
 * [Getting Started](Getting Started)
 * [Changing Defaults and Extending the Class](Changing-Defaults-and-Extending-the-Class)
 * [Friendly Names](friendly_directives_and_sources)
+* [Header Proposals](header-proposals)
 
 # Functions
 
