@@ -244,7 +244,7 @@ the CSP.
 #### Content-Security-Policy-Report-Only
 All of the above is applicable to report only policies in exactly the same way.
 To tell SecureHeaders that you're creating a report only policy, simply use
-`->cspro` in place of `->csp`.
+[`->cspro`](cspro) in place of `->csp`.
 
 As an alternate method, you can also include the boolean `true`, or a non zero
 integer (loosely compares to `true`) in the regular `->csp` function's argument
