@@ -217,7 +217,7 @@ $headers->csp(
 #### Behaviour when a CSP header has already been set
 ```php
 header("Content-Security-Policy: default-src 'self'; script-src http://insecure.cdn.org 'self'");
-$headers->header(
+$headers->addHeader(
     'Content-Security-Policy',
     "block-all-mixed-content; img-src 'self' https://cdn.net"
 );
@@ -233,7 +233,7 @@ script-src https://another.domain.example.com http://insecure.cdn.org 'self';
 default-src 'self';
 ```
 
-This merge capability is fully supported by `->header` (so that if two
+This merge capability is fully supported by `->addHeader` (so that if two
 calls to add header are made – the CSPs will be extracted and merged).
 
 However, because `header` is part of PHP, this will continue to behave as
