@@ -1,11 +1,11 @@
 ## Description
 ```php
-string csp_hash_file(
-    string $friendly_directive,
+string cspHashFile(
+    string $friendlyDirective,
     string $string
     [, string $algo = 'sha256'
-    [, mixed $report_only = null ] ]
+    [, mixed $reportOnly = null ] ]
 )
 ```
 
-`->csp_hash_file()` is an alias for [`->csp_hash`](csp_hash) with [is_file](csp_hash#is_file) set to true.
+`->cspHashFile()` is an alias for [`->cspHash`](cspHash) with [isFile](cspHash#isFile) set to true.

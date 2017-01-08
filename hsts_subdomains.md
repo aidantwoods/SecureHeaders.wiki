@@ -1,9 +1,9 @@
 ## Description
 ```php
-void hsts_subdomains ( [ mixed $mode = true ] )
+void hstsSubdomains ( [ mixed $mode = true ] )
 ```
 
-`->hsts_subdomains()` is used add or remove the `includeSubDomains` flag from the [HSTS](hsts) policy (note this can be done with the hsts function too).
+`->hstsSubdomains()` is used add or remove the `includeSubDomains` flag from the [HSTS](hsts) policy (note this can be done with the hsts function too).
 
 ## Parameters
 ### mode

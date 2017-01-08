@@ -2,9 +2,9 @@
 ```php
 void hpkp ( 
     string | array $pins
-    [, int | string $max_age = null
+    [, int | string $maxAge = null
     [, mixed $subdomains = null 
-    [, string $report_uri = null ] ] ] 
+    [, string $reportUri = null ] ] ] 
 )
 ```
 
@@ -26,7 +26,7 @@ $headers->hpkp($pins);
 
 The above will add `pin1`, `pin2`, and `pin3` with the associated hash label `sha256`. This is the only valid HPKP hashing algorithm at time of writing. The default will be updated as newer algorithms become available **make sure you either read the changelog or specify the algorithm you want to use to avoid breakage across updates**.
 
-### max_age
+### maxAge
 The length, in seconds that a browser should enforce the policy after last receiving it.
 
 If this is left unset across all calls to  `->hpkp`, the value will default to 10 seconds (which isn't much use – so it is best to set the value).
@@ -34,5 +34,5 @@ If this is left unset across all calls to  `->hpkp`, the value will default to 1
 ### subdomains
 Loosely casted to a boolean, whether to include the `includeSubDomains` flag to deploy the policy across the entire domain. `true` enables this flag.
 
-### report_uri
+### reportUri
 A reporting address to send violation reports to.

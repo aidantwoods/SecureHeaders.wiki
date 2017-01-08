@@ -32,13 +32,13 @@ Of course, if you want to add additional CSP sources on the fly per page, simply
 
 
 ### Auto send headers
-Don't want to have to call [`->done`](done), write an extension that enables [`->done_on_output`](done_on_output) on instance construction.
+Don't want to have to call [`->done`](done), write an extension that enables [`->doneOnOutput`](doneOnOutput) on instance construction.
 ```php
 
 class CustomSecureHeaders extends SecureHeaders{
     public function __construct()
     {
-        $this->done_on_output();
+        $this->doneOnOutput();
     }
 }
 ```
@@ -48,18 +48,18 @@ $headers = new CustomSecureHeaders;
 ```
 
 ### Whatever suits you
-This one will enable [`->done_on_output`](done_on_output), generate some nonces to use for `style-src` and `script-src`, and enable [`->strict_mode`](strict_mode).
+This one will enable [`->doneOnOutput`](doneOnOutput), generate some nonces to use for `style-src` and `script-src`, and enable [`->strictMode`](strictMode).
 
 ```php
 class CustomSecureHeaders extends SecureHeaders{    
     public function __construct()
     {
-        $this->done_on_output();
+        $this->doneOnOutput();
 
-        $this->strict_mode();
+        $this->strictMode();
 
-        $this->csp_nonce('style');
-        $this->csp_nonce('script');
+        $this->cspNonce('style');
+        $this->cspNonce('script');
     }
 }
 ```
@@ -69,7 +69,7 @@ Again, this can all be applied by creating an instance of the extension
 $headers = new CustomSecureHeaders;
 ```
 
-Note that by default [`csp_nonce`](csp_nonce) will return an existing nonce value. This should make embedding the nonce value in any scripts or style attributes relatively easy.
-E.g. the nonce for `script-src` can be accessed globally via `$headers->csp_nonce('script')` (without generating a new unnecessary one). The nonce for `style-src` could also be accessed in a similar fashion.
+Note that by default [`cspNonce`](cspNonce) will return an existing nonce value. This should make embedding the nonce value in any scripts or style attributes relatively easy.
+E.g. the nonce for `script-src` can be accessed globally via `$headers->cspNonce('script')` (without generating a new unnecessary one). The nonce for `style-src` could also be accessed in a similar fashion.
 
 **Make sure not to use nonces where the content given the nonce is partially of user origin! This would allow an attacker to bypass the protections of CSP!**

@@ -1,16 +1,16 @@
 ## Description
 ```php
-boolean remove_csp_directive(
+boolean removeCSPDirective(
     string $directive
-    [, mixed $report_only = null ]
+    [, mixed $reportOnly = null ]
 )
 ```
 
-`->remove_csp_directive()` is used to remove a previously added directive from CSP.
+`->removeCSPDirective()` is used to remove a previously added directive from CSP.
 
 ## Parameters
 ### directive
 The directive (case insensitive) to remove.
 
-### report_only
+### reportOnly
 Loosely casted as a boolean, `true` ensures the function acts on the report only policy, `false` (the default, as `null` casts to false) ensures the function acts on the enforced policy.

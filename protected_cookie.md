@@ -1,12 +1,12 @@
 ## Description
 ```php
-void protected_cookie (
+void protectedCookie (
     string | array $name,
     int $mode = SecureHeaders::COOKIE_DEFAULT
 )
 ```
 
-`->protected_cookie()` is used to configure which cookies SecureHeaders will regard as protected.
+`->protectedCookie()` is used to configure which cookies SecureHeaders will regard as protected.
 
 SecureHeaders will consider substrings and names of cookies separately. By default, cookies that case insensitively match the following substrings or names will be regarded as protected.
 

@@ -6,4 +6,4 @@ void header (
 )
 ```
 
-Alias of [`->add_header`](add_header)
+Alias of [`->addHeader`](addHeader)

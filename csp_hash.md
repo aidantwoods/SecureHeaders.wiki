@@ -1,7 +1,7 @@
 ## Description
 ```php
-string csp_hash(
-    string $friendly_directive,
+string cspHash(
+    string $friendlyDirective,
     string $string
     [, string $algo = 'sha256'
     [, mixed $is_file = null
@@ -9,14 +9,14 @@ string csp_hash(
 )
 ```
 
-`->csp_hash()` is used to generate a hash of the provided [`$string`](#string) value, and have it added to the [`$friendly_directive`](#friendly_directive) directive in CSP.
+`->cspHash()` is used to generate a hash of the provided [`$string`](#string) value, and have it added to the [`$friendlyDirective`](#friendlyDirective) directive in CSP.
 
 ## Parameters
-### friendly_directive
+### friendlyDirective
 The (case insensitive) [friendly name](friendly_directives_and_sources#directives) that the hash should be to be added to.
 
 ### string
-The string that should be hashed and added to the [`$friendly_directive`](friendly_directives_and_sources#directives) directive.
+The string that should be hashed and added to the [`$friendlyDirective`](friendly_directives_and_sources#directives) directive.
 
 ### algo
 The hashing algorithm to use. CSP currently supports `sha256`, `sha384`, `sha512`.

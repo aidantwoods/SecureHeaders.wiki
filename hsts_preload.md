@@ -1,9 +1,9 @@
 ## Description
 ```php
-void hsts_preload ( [ mixed $mode = true ] )
+void hstsPreload ( [ mixed $mode = true ] )
 ```
 
-`->hsts_preload()` is used add or remove the `preload` flag from the [HSTS](hsts) policy (note this can be done with the hsts function too).
+`->hstsPreload()` is used add or remove the `preload` flag from the [HSTS](hsts) policy (note this can be done with the hsts function too).
 
 ## Parameters
 ### mode

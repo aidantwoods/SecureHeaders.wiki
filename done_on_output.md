@@ -1,11 +1,11 @@
 ## Description
 ```php
-void done_on_output ( [ mixed $mode = true ] )
+void doneOnOutput ( [ mixed $mode = true ] )
 ```
 
-`->done_on_output()` is used to enable or disable output buffering with [`ob_start`](https://secure.php.net/manual/function.ob-start.php). When enabled, the `ob_start` callback will be set to automatically call [`->done()`](done) upon the first byte of output.
+`->doneOnOutput()` is used to enable or disable output buffering with [`ob_start`](https://secure.php.net/manual/function.ob-start.php). When enabled, the `ob_start` callback will be set to automatically call [`->done()`](done) upon the first byte of output.
 
-If unconfigured, the default setting for `->done_on_output` is off.
+If unconfigured, the default setting for `->doneOnOutput` is off.
 
 ## Parameters
 ### mode

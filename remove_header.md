@@ -1,9 +1,9 @@
 ## Description
 ```php
-boolean remove_header ( string $name )
+boolean removeHeader ( string $name )
 ```
 
-`->remove_header()` is used to queue a header for removal.
+`->removeHeader()` is used to queue a header for removal.
 
 Upon calling [`->done`](done) the header will be removed. This function can be used to manually prevent [automatic headers](auto) from being sent.
 
@@ -12,6 +12,6 @@ Upon calling [`->done`](done) the header will be removed. This function can be u
 Case insensitive name of the header to remove.
 
 ## Return Values
-`->remove_header()` will return either true or false indicating whether the header specified *was* present in the internal header list (note that automatic headers will not appear in this list).
+`->removeHeader()` will return either true or false indicating whether the header specified *was* present in the internal header list (note that automatic headers will not appear in this list).
 
 Calling this function guarantees removal of the specified header, the return value only aims to provide some context as to whether the function had an effect.

@@ -1,9 +1,9 @@
 ## Description
 ```php
-void strict_mode ( [ mixed $mode = true ] )
+void strictMode ( [ mixed $mode = true ] )
 ```
 
-`->strict_mode()` will turn strict mode on or off.
+`->strictMode()` will turn strict mode on or off.
 
 When enabled, strict mode will auto-enable HSTS with a 1 year duration, and the `includeSubDomains` and `preload` flags set. Note that this HSTS policy is made as a [header proposal](header-proposals), and can thus be removed or modified.
 

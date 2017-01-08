@@ -1,13 +1,13 @@
 ## Description
 ```php
-void safe_mode ( [ mixed $mode = true ] )
+void safeMode ( [ mixed $mode = true ] )
 ```
 
-`->safe_mode()` will turn safe mode on or off.
+`->safeMode()` will turn safe mode on or off.
 
 Safe mode will modify certain headers that may cause lasting effects so to limit how long accidental effects can last for.
 
-Note that exceptions can be made to safe-mode on a header by header basis with [`->safe_mode_exception`](safe_mode_exception)
+Note that exceptions can be made to safe-mode on a header by header basis with [`->safeModeException`](safeModeException)
 
 ## Parameters
 ### mode
@@ -17,7 +17,7 @@ Loosely casted to a boolean, `true` turns safe mode on, `false` turns it off. Th
 For example, if the following code was run (safe mode can be called at any point before `->done()` to be effective)
 ```php
 $headers->hsts();
-$headers->safe_mode();
+$headers->safeMode();
 ```
 HSTS would still be enabled (as asked), but would be limited to lasting 24 hours.
 SecureHeaders would also generate the following notice
@@ -32,7 +32,7 @@ For example, if I use PHPs built in header function to set HSTS for 1 year, for 
 
 ```php
 header('Strict-Transport-Security: max-age=31536000; includeSubDomains; preload');
-$headers->safe_mode();
+$headers->safeMode();
 ```
 
 The same above notice will be generated, max-age will be modified to 1 day, and the preload and includesubdomains flags will be removed. 

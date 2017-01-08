@@ -1,9 +1,9 @@
 ## Description
 ```php
-void error_reporting ( mixed $mode )
+void errorReporting ( mixed $mode )
 ```
 
-`->error_reporting()` is used to enable or disable error reporting.
+`->errorReporting()` is used to enable or disable error reporting.
 
 Note that SecureHeaders will honour the PHP configuration for error reporting level and for whether errors are displayed by default. If you would like to specifically turn off errors from only SecureHeaders then use this function.
 

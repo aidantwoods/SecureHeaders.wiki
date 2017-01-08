@@ -13,17 +13,17 @@ $headers->done();
 Here's an even better one (but don't copy paste it into production code unless you understand what HSTS preloading is):
 ```php
 $headers = new SecureHeaders();
-$headers->strict_mode();
-$headers->csp_nonce('script');
+$headers->strictMode();
+$headers->cspNonce('script');
 $headers->done();
 ```
-As an aside to that warning, do take a look at [`->safe_mode`](safe_mode) if you're worried about breaking something with headers (or don't plan on reading the documentation before typing).
+As an aside to that warning, do take a look at [`->safeMode`](safeMode) if you're worried about breaking something with headers (or don't plan on reading the documentation before typing).
 
 For more on these examples, [see below](#examples).
 
 # Getting Started
 
-To get started with SecureHeaders, you need only create an instance of the class and call [`->done`](done) before your first byte of output. If you're not sure where, or what that is then you can tell SecureHeaders to set all the headers for you when output is generated, using [`->done_on_output`](done_on_output).
+To get started with SecureHeaders, you need only create an instance of the class and call [`->done`](done) before your first byte of output. If you're not sure where, or what that is then you can tell SecureHeaders to set all the headers for you when output is generated, using [`->doneOnOutput`](doneOnOutput).
 
 The former option is simply the following two lines of code:
 ```php
@@ -40,7 +40,7 @@ The following details behaviour that is automatically applied to every instance 
 ### Added Headers
 When `->done` was called, SecureHeaders analysed all the headers already loaded in PHPs internal list. 
 
-As part of this process, the following headers will be sent. This provided they don't already have values (and are not explicitly removed using [`->remove_header`](remove_header)).
+As part of this process, the following headers will be sent. This provided they don't already have values (and are not explicitly removed using [`->removeHeader`](removeHeader)).
 
 ```
 X-Content-Type-Options:nosniff
@@ -65,13 +65,13 @@ It is also advisable that the `Server` header is removed, because it leaks much 
 ### Protected Cookies
 
 If any cookies have been set at any time before `->done()` is
-called(, or at any time before the first byte of output if `->done_on_output()` is set).
+called(, or at any time before the first byte of output if `->doneOnOutput()` is set).
 
 Consider the following as an example.
 ```php
 <?php
 $headers = new SecureHeaders();
-$headers->done_on_output();
+$headers->doneOnOutput();
 
 setcookie('auth', generateSuperSecretAuthenticationString());
 ?>
@@ -88,7 +88,7 @@ Even though in the current PHP configuration, cookie flags `Secure` and `HTTPOnl
 Set-Cookie:auth=supersecretauthenticationstring; secure; HttpOnly
 ```
 
-These flags were inserted by SecureHeaders because the cookie name contained the substring `auth`. Of course if that was a bad assumption, you can correct SecureHeaders' behaviour ([`->protected_cookie`](protected_cookie)), conversely you can tell SecureHeaders about some of your cookies that have less obvious names – but may need protecting in case of accidental missing flags.
+These flags were inserted by SecureHeaders because the cookie name contained the substring `auth`. Of course if that was a bad assumption, you can correct SecureHeaders' behaviour ([`->protectedCookie`](protectedCookie)), conversely you can tell SecureHeaders about some of your cookies that have less obvious names – but may need protecting in case of accidental missing flags.
 
 # More
 
@@ -112,12 +112,12 @@ The lines calling [`->csp`](csp) will add `'self'` as a whitelisted source to `d
 #### Example 2
 ```php
 $headers = new SecureHeaders();
-$headers->strict_mode();
-$headers->csp_nonce('script');
+$headers->strictMode();
+$headers->cspNonce('script');
 $headers->done();
 ```
-Here, [`->strict_mode`](strict_mode) is used. Strict mode will deploy Strict-Transport-Security with a one year duration, and `includeSubDomains` and `preload` flags. (You'll still have to [manually submit](https://hstspreload.appspot.com/) your domain to become preloaded though).
+Here, [`->strictMode`](strictMode) is used. Strict mode will deploy Strict-Transport-Security with a one year duration, and `includeSubDomains` and `preload` flags. (You'll still have to [manually submit](https://hstspreload.appspot.com/) your domain to become preloaded though).
 
 Strict mode will also opportunistically enable `'strict-dynamic'` in CSP – which disables the whitelist in CSP3 compliant browsers for the `script-src` directive in favour of hashes and nonces.
 
-The line calling [`->csp_nonce`](csp_nonce) simply generates a nonce for the `script-src` directive. Note that this nonce can be retrieved at any time by calling the same function with `script-src`, or one of its [friendly names](friendly_directives_and_sources) (as above). By default `->csp_nonce` will only generate a new nonce for the directive if one does not already exist, and will always return a nonce for the directive specified (whether it be newly generated, or an already existing nonce).
+The line calling [`->cspNonce`](cspNonce) simply generates a nonce for the `script-src` directive. Note that this nonce can be retrieved at any time by calling the same function with `script-src`, or one of its [friendly names](friendly_directives_and_sources) (as above). By default `->cspNonce` will only generate a new nonce for the directive if one does not already exist, and will always return a nonce for the directive specified (whether it be newly generated, or an already existing nonce).

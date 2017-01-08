@@ -1,7 +1,7 @@
 ## Description
 ```php
 void hsts ( 
-    [ int | string $max_age = 31536000 
+    [ int | string $maxAge = 31536000 
     [, mixed $subdomains = false 
     [, mixed $preload = false ] ] ] 
 )
@@ -12,7 +12,7 @@ void hsts (
 HSTS makes sure that a user's browser will fill the role of redirecting them from HTTP to HTTPS so that they need not trust an insecure response from the network.
 
 ## Parameters
-### max_age
+### maxAge
 The length, in seconds either as a string, or an integer – specify the length that a user's browser should remember that the application is HTTPS only.
 
 ### subdomains
