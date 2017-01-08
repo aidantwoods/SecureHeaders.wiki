@@ -8,17 +8,17 @@
 
 ### General
 * [done](done)
-* [done_on_output](done_on_output)
+* [doneOnOutput](doneOnOutput)
 
 ### Settings
 * [auto](auto)
-* [correct_header_name](correct_header_name)
-* [csp_legacy](csp_legacy)
-* [error_reporting](error_reporting)
-* [protected_cookie](protected_cookie)
-* [safe_mode](safe_mode)
-* [safe_mode_exception](safe_mode_exception)
-* [strict_mode](strict_mode)
+* [correctHeaderName](correctHeaderName)
+* [cspLegacy](cspLegacy)
+* [errorReporting](errorReporting)
+* [protectedCookie](protectedCookie)
+* [safeMode](safeMode)
+* [safeModeException](safeModeException)
+* [strictMode](strictMode)
 
 ### Policies
 * [csp](csp)
@@ -27,23 +27,23 @@
 * [hsts](hsts)
 
 ### CSP Hashes and Nonces
-* [csp_hash](csp_hash)
-* [csp_hash_file](csp_hash_file)
-* [csp_nonce](csp_nonce)
-* [cspro_hash](cspro_hash)
-* [cspro_hash_file](cspro_hash_file)
-* [cspro_nonce](cspro_nonce)
-* [return_existing_nonce](return_existing_nonce)
+* [cspHash](cspHash)
+* [cspHashFile](cspHashFile)
+* [cspNonce](cspNonce)
+* [csproHash](csproHash)
+* [csproHashFile](csproHashFile)
+* [csproNonce](csproNonce)
+* [returnExistingNonce](returnExistingNonce)
 
 ### Policy Adjustments
-* [hpkp_subdomains](hpkp_subdomains)
-* [hsts_preload](hsts_preload)
-* [hsts_subdomains](hsts_subdomains)
-* [remove_csp_directive](remove_csp_directive)
-* [remove_csp_source](remove_csp_source)
-* [reset_csp](reset_csp)
+* [hpkpSubdomains](hpkpSubdomains)
+* [hstsPreload](hstsPreload)
+* [hstsSubdomains](hstsSubdomains)
+* [removeCSPDirective](removeCSPDirective)
+* [removeCSPSource](removeCSPSource)
+* [resetCSP](resetCSP)
 
 ### Headers and Cookies
 * [header](header)
-* [remove_cookie](remove_cookie)
-* [remove_header](remove_header)
+* [removeCookie](removeCookie)
+* [removeHeader](removeHeader)
