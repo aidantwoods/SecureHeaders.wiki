@@ -1,5 +1,5 @@
 # Information
-* [Getting Started](Getting-Started)
+* [Getting Started](Getting Started)
 * [Changing Defaults and Extending the Class](Changing-Defaults-and-Extending-the-Class)
 * [Friendly Names](friendly_directives_and_sources)
 * [Header Proposals](header-proposals)
@@ -7,15 +7,15 @@
 # Functions
 
 ### General
-* [done](done)
-* [doneOnOutput](doneOnOutput)
+* [apply](apply)
+* [applyOnOutput](applyOnOutput)
 
 ### Settings
 * [auto](auto)
-* [correctHeaderName](correctHeaderName)
 * [cspLegacy](cspLegacy)
 * [errorReporting](errorReporting)
 * [protectedCookie](protectedCookie)
+* [reportMissingException](reportMissingException)
 * [safeMode](safeMode)
 * [safeModeException](safeModeException)
 * [strictMode](strictMode)
@@ -25,6 +25,7 @@
 * [cspro](cspro)
 * [hpkp](hpkp)
 * [hsts](hsts)
+* [expectCT](expectCT)
 
 ### CSP Hashes and Nonces
 * [cspHash](cspHash)
@@ -44,6 +45,6 @@
 * [resetCSP](resetCSP)
 
 ### Headers and Cookies
-* [header](header)
 * [removeCookie](removeCookie)
 * [removeHeader](removeHeader)
+* [sameSiteCookies](sameSiteCookies)
