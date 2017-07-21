@@ -3,7 +3,7 @@
 void auto ([ integer $mode = self::AUTO_ALL ] )
 ```
 
-Enable or disable certain automatically applied header functions
+Enable or disable certain automatically applied header functions.
 If unconfigured, the default setting is `SecureHeaders::AUTO_ALL`.
 
 ## Parameters
