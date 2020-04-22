@@ -50,10 +50,9 @@ The name (or substring of the name, depending on mode configuration),
 
 ### COOKIE_DEFAULT
 ```php
-SecureHeaders::COOKIE_DEFAULT = ~SecureHeaders::COOKIE_REMOVE
-                              &  SecureHeaders::COOKIE_SUBSTR
+SecureHeaders::COOKIE_DEFAULT = SecureHeaders::COOKIE_SUBSTR
 ```
-`COOKIE_DEFAULT` enables not `COOKIE_REMOVE` (i.e. add the cookie to the list), and causes [`$name`](#name) to refer to a cookie name substring (or substrings if an array is given).
+`COOKIE_DEFAULT` enables `COOKIE_SUBSTR`, causing [`$name`](#name) to refer to a cookie name substring (or substrings if an array is given).
 
 ### COOKIE_NAME
 ```php
